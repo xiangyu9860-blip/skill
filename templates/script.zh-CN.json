@@ -1,0 +1,14 @@
+{
+  "title": "小镇里的一次误会（虚构示例）",
+  "language": "zh-CN",
+  "voice": "zf_001",
+  "speed": 1.0,
+  "pause": 0.08,
+  "tail": 0.35,
+  "rate_range": [220, 320],
+  "caption_max_chars": 8,
+  "lines": [
+    {"text": "镇上的钟突然快了五分钟。", "who": "narrator"},
+    {"text": "大家都以为钟坏了，只有钟表匠知道原因。", "who": "narrator"}
+  ]
+}
